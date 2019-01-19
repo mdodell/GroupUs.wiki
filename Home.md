@@ -1,1 +1,1 @@
-Welcome to the GroupUs wiki!
+Welcome to the GroupUs Wiki! GroupUs is an Independent Study created by Adam Fleishaker '21, R Matthews '19, Mitchell Dodell '21 under guidance from Professor Timothy Hickey.
